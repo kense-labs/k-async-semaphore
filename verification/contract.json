@@ -1,0 +1,8 @@
+{
+  "scope": "单调度器计数信号量，使用不复用的票号防止二次释放，非阻塞获取。",
+  "domain": "两个许可下的全部 8 步获取与按栈释放序列。",
+  "mutant": [
+    "    if s.used >= s.capacity || s.next_id == 9223372036854775807 { return \"unavailable\"; } return \"\";",
+    "    if s.used > s.capacity || s.next_id == 9223372036854775807 { return \"unavailable\"; } return \"\";"
+  ]
+}
